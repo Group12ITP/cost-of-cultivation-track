@@ -14,6 +14,8 @@ const icons = {
   planner: "M3 3v18h18 M6 6h8 M9 11h10 M14 16h7",
   field: "m2 7 7-3 6 3 7-3v14l-7 3-6-3-7 3z M9 4v14 M15 7v14",
   progress: "M3 5h5v14H3z M10 5h5v9h-5z M17 5h5v11h-5z",
+  approvals: "M4 3h13l3 3v15H4z M8 12l3 3 5-6 M8 7h4",
+  cropcut: "M5 19h14 M12 19V5m0 7C7 12 6 9 6 6c4 0 6 2 6 6m0 3c5 0 6-3 6-6-4 0-6 2-6 6",
   samples: "M4 4h16v16H4z M8 8h8 M8 12h8 M8 16h5",
   officers: "M9 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M2 21v-2a7 7 0 0 1 14 0v2 M16 5a4 4 0 0 1 0 7m2 3a6 6 0 0 1 4 6",
   accommodation: "M2 20V6m0 10h20v4m-20-8h20v4M5 8h4v4m2-3h8l3 3",
@@ -38,6 +40,8 @@ const nav = {
   planner: "Programme Planner",
   field: "Field Programmes",
   progress: "Progress Tracker",
+  approvals: "COC Approvals",
+  cropcut: "Crop Cut Estimates",
   samples: "Samples and Questionnaires",
   officers: "Officers and Attendance",
   accommodation: "Accommodation",
@@ -903,6 +907,14 @@ async function render() {
   if (view === "overview") {
     overview(h);
     return
+  }
+
+  if (view === "approvals" || view === "cropcut") {
+    const {renderSop}=await import("./sop.js");
+    if(!h.isConnected)return;
+    await renderSop(h,{api,seasonId:sid,seasonName:season(),
+      track:view==="approvals"?"coc":"crop-cut",programmes:data.programmes,openProgramme:programmeDetail});
+    return;
   }
 
   if (view === "planner") {

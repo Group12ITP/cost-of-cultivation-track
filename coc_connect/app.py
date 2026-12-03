@@ -24,7 +24,7 @@ from starlette.middleware.trustedhost import TrustedHostMiddleware
 from . import database as db
 from . import relations
 from . import office
-from . import reporting
+from . import reporting, sop
 from .config import workbook_path
 from .database import select
 from .workbook.ingest import LocalExcelAdapter, measure
@@ -770,6 +770,7 @@ def bundled_preview(req: Request):
 
 office.register(app, lambda: engine, auth)
 reporting.register(app, lambda: engine, auth)
+sop.register(app, lambda: engine, auth)
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser()

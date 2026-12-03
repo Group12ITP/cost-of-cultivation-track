@@ -5,6 +5,8 @@ const fraction = new Intl.NumberFormat("en-LK",{style:"percent",maximumFractionD
 const moduleMeta = {
   planner: {section:"Plan",description:"Schedule programme activities and compare recorded work with planned dates.",tone:"lime"},
   field: {section:"Fieldwork",description:"Review programme records, survey dates and field-trip assignments.",tone:"green"},
+  approvals: {section:"Workflow",description:"Manage COC submissions, approvals and evidence by season.",tone:"mist",art:"sync"},
+  cropcut: {section:"Field estimates",description:"Track Crop Cut sampling, vouchers, land factors and report sign-off.",tone:"gold",art:"samples"},
   progress: {section:"Delivery",description:"Find programmes by workflow stage and recorded status.",tone:"mist"},
   samples: {section:"Evidence",description:"Compare sample allocations and review questionnaire submissions.",tone:"gold"},
   officers: {section:"People",description:"Review assignments, participation and attendance evidence.",tone:"mist"},
@@ -58,7 +60,7 @@ export function cropArt(crop) {
 }
 
 export function moduleArt(view) {
-  return illustration("modules",view,"module-art","0 0 120 96");
+  return illustration("modules",moduleMeta[view]?.art || view,"module-art","0 0 120 96");
 }
 
 export function decoratePage(header,view,season,freshness) {
@@ -85,7 +87,7 @@ export function renderQuickAccess(host,nav,navigate,permitted) {
   const panel=node("section","workspace-launch");
   const head=node("h2","","Explore this workspace");
   const list=node("div","workspace-launch-grid");
-  for(const key of ["planner","field","progress","samples","officers","accommodation","reports","sync","admin"]){
+  for(const key of ["planner","field","progress","approvals","cropcut","samples","officers","accommodation","reports","sync","admin"]){
     if(!permitted(key))continue;
     const card=button("","workspace-launch-card",()=>navigate(key));
     card.dataset.tone=moduleMeta[key].tone;

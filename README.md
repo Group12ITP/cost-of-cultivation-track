@@ -25,6 +25,7 @@ start-local.ps1               Windows launcher for a native install
 - [Workbook coverage and office workflows](docs/WORKBOOK_COVERAGE.md)
 - [Source reconciliation and open timeline flags](docs/DATA_QUALITY.md)
 - [Operational register field mapping](docs/DIRECTORY_MAPPING.md)
+- [COC and Crop Cut office workflows](docs/SOP_WORKFLOWS.md)
 - [HTTP API](docs/API.md)
 
 The application runs on Python 3.13 and MySQL 8. The interface is served by FastAPI, so starting the application requires no frontend build. Each installation starts with its own database and administrators. Place an authorized copy of the operational workbook in the local imports directory or upload it through **Data Synchronization**.

@@ -109,7 +109,7 @@ const path = require("node:path");
     const launch=page.locator(".landing-header");
     await launch.waitFor();
     assert.match(await launch.evaluate(el=>getComputedStyle(el).backgroundImage),/field-landscape/);
-    assert.equal(await page.locator(".workspace-launch-card").count(),9);
+    assert.equal(await page.locator(".workspace-launch-card").count(),11);
     await page.getByRole("link",{name:"Skip to main content"}).focus();
     await page.keyboard.press("Enter");
     assert.equal(await page.evaluate(()=>document.activeElement.id),"page-content");
@@ -488,11 +488,52 @@ const path = require("node:path");
         await page.locator("#modal[open] button").first().click();
       }
     }
+    await page.locator('[data-nav="approvals"]').click();
+    await page.getByRole("button",{name:"New COC case",exact:true}).click();
+    const newCoc = page.getByRole("dialog",{name:"New COC case",exact:true});
+    await newCoc.getByLabel("Case title").fill("COC browser approval");
+    await newCoc.getByRole("button",{name:"Create case",exact:true}).click();
+    await page.getByRole("heading",{name:"COC browser approval",exact:true}).waitFor();
+    await page.getByRole("button",{name:"Assign responsibilities",exact:true}).click();
+    const assign = page.getByRole("dialog",{name:"Assign responsibilities",exact:true});
+    await assign.getByLabel("Reviewer",{exact:true}).selectOption({label:"workflow-test · System Administrator"});
+    await assign.getByLabel("Assignment or change reason").fill("Reviewer for SOP check");
+    await assign.getByRole("button",{name:"Save assignment",exact:true}).click();
+    await page.getByText("Responsibilities saved.",{exact:true}).waitFor();
+    const sop = page.locator(".sop-detail");
+    await sop.getByLabel("CROPIX source or cultivation-area file reference").fill("Written export");
+    await sop.getByLabel("Method or selection reference").fill("Supervisor's approved sample sheet");
+    await sop.getByRole("button",{name:"Add register row",exact:true}).click();
+    await sop.getByLabel("District", {exact:true}).fill("Ampara");
+    await sop.getByLabel("AI range", {exact:true}).fill("AI-A");
+    await sop.getByLabel("Sample size",{exact:true}).fill("3");
+    await sop.getByRole("button",{name:"Save draft",exact:true}).click();
+    await sop.getByRole("button",{name:"Submit for review",exact:true}).click();
+    await sop.getByRole("button",{name:"Approve version",exact:true}).click();
+    const approval = page.getByRole("dialog",{name:"Approve version · Version 1",exact:true});
+    await approval.getByLabel("Review note").fill("Checked sample allocation");
+    await approval.getByRole("button",{name:"Approve version",exact:true}).click();
+    await page.getByText("Version approved.",{exact:true}).waitFor();
+
+    await page.locator('[data-nav="cropcut"]').click();
+    await page.getByRole("button",{name:"New Crop Cut case",exact:true}).click();
+    const newCropCut = page.getByRole("dialog",{name:"New Crop Cut case",exact:true});
+    await newCropCut.getByLabel("Case title").fill("Crop Cut browser case");
+    await newCropCut.getByRole("button",{name:"Create case",exact:true}).click();
+    await page.getByRole("heading",{name:"Land-factor workstream",exact:true}).waitFor();
+    await page.getByRole("heading",{name:"Survey workstream",exact:true}).waitFor();
+    await page.getByRole("button",{name:"Open CROPIX reference lookup",exact:true}).click();
+    await page.getByRole("combobox",{name:"Reference dataset",exact:true}).waitFor();
+    if(process.env.COC_TEST_SOP_SCREENSHOT)
+      await page.screenshot({path:process.env.COC_TEST_SOP_SCREENSHOT,animations:"disabled"});
+    await page.setViewportSize({width:390,height:844});
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"SOP workspace fits mobile");
+    await page.setViewportSize({width:1490,height:950});
     await page.locator('[data-nav="overview"]').click();
 
     assert.deepEqual(errors, []);
     console.log(
-      "Passed all existing workspaces, district maps and drilldowns, illustrated navigation, report loading/retry, timeline filtering, mobile layouts, and workbook reconciliation."
+      "Passed all existing workspaces, district maps and drilldowns, illustrated navigation, report loading/retry, timeline filtering, SOP approvals and Crop Cut, mobile layouts, and workbook reconciliation."
       );
   } finally {
     await browser.close()

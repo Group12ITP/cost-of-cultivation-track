@@ -205,11 +205,11 @@ STATUSES = [
     "Cancelled",
     "Not Applicable",
 ]
-PERMS = ["programme", "workflow", "schedule", "register", "import", "admin", "export"]
+PERMS = ["programme", "workflow", "schedule", "register", "import", "admin", "export", "sop_approve"]
 ROLE_MAP = {
     "System Administrator": PERMS,
-    "Programme Coordinator": PERMS[:-2] + ["export"],
-    "Supervisor": ["programme", "workflow", "schedule", "register", "export"],
+    "Programme Coordinator": ["programme", "workflow", "schedule", "register", "import", "export"],
+    "Supervisor": ["programme", "workflow", "schedule", "register", "export", "sop_approve"],
     "Field Officer": ["register"],
     "Tabulation Officer": ["workflow"],
     "Analyst": ["workflow", "export"],

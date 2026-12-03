@@ -1,6 +1,6 @@
 from alembic import context
 from coc_connect import database
-from coc_connect import relations
+from coc_connect import relations, sop_models
 
 engine = database.connect()
 with engine.connect() as connection:

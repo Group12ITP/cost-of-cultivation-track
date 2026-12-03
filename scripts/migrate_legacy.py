@@ -12,6 +12,7 @@ from sqlalchemy import create_engine, inspect, select
 from coc_connect import database as db
 from coc_connect import relations  # Register the operational tables in db.meta.
 from coc_connect.config import PROJECT_ROOT
+from coc_connect.sop_models import SOP_TABLES
 
 
 def sqlite_source(path):
@@ -27,7 +28,7 @@ def transfer(source, target, verify_only=False):
     with source.connect() as origin, target.begin() as destination:
         origin.exec_driver_sql("BEGIN")
         source_tables = set(inspect(origin).get_table_names())
-        missing = [table.name for table in tables if table.name not in source_tables]
+        missing = [table.name for table in tables if table.name not in source_tables and table not in SOP_TABLES]
         if missing:
             raise ValueError("Source schema is missing tables: " + ", ".join(missing))
 
@@ -41,6 +42,11 @@ def transfer(source, target, verify_only=False):
 
         counts = {}
         for table in tables:
+            if table.name not in source_tables:
+                if destination.scalar(select(table.c.id).limit(1)) is not None:
+                    raise ValueError(f"Destination table {table.name} has rows absent from the legacy source.")
+                counts[table.name] = 0
+                continue
             statement = select(table).order_by(table.c.id)
             if not verify_only:
                 with origin.execute(statement) as data:
