@@ -1,0 +1,22 @@
+# Local configuration, runtime and test output
+.env
+.env.*
+!.env.example
+.runtime/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+node_modules/
+test-results/
+
+# Operational inputs and databases
+/data/imports/*
+!/data/imports/.gitkeep
+*.xlsx
+*.xlsm
+*.xls
+*.sqlite*
+*.db
+*.db-*
+*.dump

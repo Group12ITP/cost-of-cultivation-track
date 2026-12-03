@@ -1,0 +1,55 @@
+.sync-root{--sync-line:#d9e3dc;--sync-ink:#203e31;--sync-green:#164c36;color:var(--sync-ink);font-family:inherit;min-width:0}
+.sync-root h2,.sync-root h3,.sync-root h4,.sync-root p{margin:0}
+.sync-top,.sync-modal-head,.sync-preview-meta,.sync-pager,.sync-controls,.sync-groups,.sync-connection,.sync-nav{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+.sync-top,.sync-modal-head,.sync-connection{justify-content:space-between}
+.sync-top h2{font-size:clamp(1.4rem,2vw,1.85rem);letter-spacing:-.035em}
+.sync-root button,.sync-root select,.sync-root input,.sync-root textarea{font:inherit}
+.sync-button,.sync-tab,.sync-chip,.sync-link{cursor:pointer;font-size:.875rem!important;font-weight:600!important;line-height:1.35;border-radius:.5rem;padding:.48rem .82rem;border:1px solid var(--sync-line);color:var(--sync-green);background:white}
+.sync-button:hover,.sync-chip:hover,.sync-tab:hover{background:#eef6f0}
+.sync-button:disabled{opacity:.45;cursor:default}
+.sync-primary,.sync-primary:hover{background:var(--sync-green);color:white;border-color:var(--sync-green)}
+.sync-primary:hover{filter:brightness(1.12)}
+.sync-nav{border-bottom:1px solid var(--sync-line);margin:1.15rem 0}
+.sync-tab{border:0;border-radius:0;background:transparent;padding:.65rem .8rem;border-bottom:3px solid transparent}
+.sync-tab[aria-current=page]{border-bottom-color:var(--sync-green)}
+.sync-card{padding:1.15rem 1.25rem;border:1px solid var(--sync-line);border-radius:.8rem;background:white;min-width:0}
+.sync-card h3,.sync-dialog h3{font-size:1.12rem}
+.sync-card>.sync-sub,.sync-root .sync-sub,.sync-root .sync-empty{color:#566c60;font-size:.9rem;margin:.6rem 0}
+.sync-root .sync-empty{padding:1.6rem .2rem}
+.sync-live:not(:empty){padding:.65rem .9rem;background:#eaf5ec;border-radius:.5rem;margin-top:.8rem}
+.sync-live.sync-error{background:#fff0e7;color:#843d16}
+.sync-tag{display:inline-block;padding:.23rem .58rem;border-radius:.38rem;background:#eef3ef;color:#315743;font-size:.82rem;text-transform:capitalize}
+.sync-connection{padding:.9rem 0;border-bottom:1px solid var(--sync-line)}
+.sync-connection:last-child{border:0}
+.sync-preview-meta{margin:.7rem 0;font-size:.9rem}
+.sync-preview-meta button{margin-left:auto}
+.sync-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:.8rem;margin:1rem 0}
+.sync-metrics>div{padding:.9rem;border-radius:.6rem;background:#f4f7f3;border:1px solid #e2eae0}
+.sync-metrics p{margin:.4rem 0;font-size:.92rem}
+.sync-metrics small{color:#58695f}
+.sync-groups{gap:.35rem;margin:1rem 0}
+.sync-chip{font-size:.8rem!important}
+.sync-chip[aria-pressed=true]{background:#ddefdf;color:#164c36;border-color:#a6c5ad}
+.sync-controls{margin:.95rem 0}
+.sync-controls input,.sync-controls select,.sync-form textarea{padding:.55rem .7rem;border:1px solid #bdcdc0;border-radius:.45rem;background:#fff;color:#26392f;max-width:100%;font-size:.9rem}
+.sync-controls input{width:min(22rem,100%)}
+.sync-scroll{overflow:auto;max-width:100%}
+.sync-table{width:100%;border-collapse:collapse;text-align:left;font-size:.89rem}
+.sync-table th,.sync-table td{padding:.68rem .6rem;vertical-align:top;border-bottom:1px solid #e4ebe5;overflow-wrap:anywhere}
+.sync-table th{font-weight:600;color:#496250;background:#f4f7f3;white-space:nowrap}
+.sync-table td:first-child{min-width:7rem}
+.sync-cell{font-variant-numeric:tabular-nums;white-space:nowrap}
+.sync-link{border:0;background:none;padding:.04rem .16rem;text-decoration:underline;text-underline-offset:2px}
+.sync-pager{justify-content:flex-end;margin-top:.75rem}
+.sync-pager span{margin-right:auto;font-size:.86rem;color:#526459}
+.sync-dialog{border:1px solid var(--sync-line);padding:1.3rem;border-radius:.8rem;width:min(43rem,92vw);max-height:85vh;overflow:auto;color:var(--sync-ink)}
+.sync-dialog::backdrop{background:#142c2270}
+.sync-dialog>p,.sync-dialog>button{margin-top:.8rem}
+.sync-modal-head{border-bottom:1px solid var(--sync-line);padding-bottom:.65rem}
+.sync-field{margin:.8rem 0}
+.sync-field h4,.sync-form label{font-size:.86rem;font-weight:600}
+.sync-field pre{margin:.35rem 0;border-radius:.4rem;background:#f4f7f3;padding:.65rem;font-size:.88rem;overflow-wrap:anywhere;white-space:pre-wrap}
+.sync-form label,.sync-form textarea{display:block;width:100%;box-sizing:border-box}
+.sync-form textarea{margin:.4rem 0 .65rem;min-height:5rem}
+.sync-root :focus-visible{outline:2px solid #2b7e55;outline-offset:2px}
+@media(max-width:650px){.sync-card{padding:.8rem}.sync-groups{gap:.25rem}.sync-table th,.sync-table td{padding:.45rem .35rem}.sync-tab{padding:.45rem .4rem}.sync-nav{gap:.2rem}}

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<title>COC Connect agricultural operations illustrations</title>
+<defs>
+  <linearGradient id="leaf" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#cbe78e"/><stop offset="1" stop-color="#65a775"/></linearGradient>
+  <linearGradient id="cream" x2="0.6" y2="1"><stop stop-color="#f4f7de"/><stop offset="1" stop-color="#d9e9c6"/></linearGradient>
+  <linearGradient id="clay" x2="1" y2="1"><stop stop-color="#ffe39a"/><stop offset="1" stop-color="#b77d4d"/></linearGradient>
+  <linearGradient id="green" x2="1" y2="1"><stop stop-color="#428975"/><stop offset="1" stop-color="#164638"/></linearGradient>
+  <linearGradient id="water" x2="1" y2="1"><stop stop-color="#c4eee1"/><stop offset="1" stop-color="#559d97"/></linearGradient>
+</defs>
+<symbol id="planner" viewBox="0 0 120 96">
+  <path fill="#aac7a5" opacity=".33" d="m14 70 45-25 51 25-48 25z"/>
+  <path fill="#305f47" d="m10 58 53 30 46-24v-8L63 81 10 53z"/>
+  <path fill="url(#leaf)" d="m10 53 50-26 49 29-46 25z"/>
+  <path d="m22 54 38 20m-25-27 38 20m-25-27 38 20m-25-27 38 20" stroke="#46866b" stroke-width="3" stroke-linecap="round"/>
+  <path fill="#567b57" d="M35 25h56v37H35z"/>
+  <rect x="31" y="20" width="55" height="40" rx="6" fill="url(#cream)"/>
+  <path fill="#397558" d="M31 26a6 6 0 0 1 6-6h43a6 6 0 0 1 6 6v6H31z"/>
+  <path d="M44 16v9m28-9v9" stroke="#305a49" stroke-width="4" stroke-linecap="round"/>
+  <path d="M40 39h24m-11 8h22m-33 7h14" stroke="#6d9b75" stroke-width="3" stroke-linecap="round"/>
+  <path d="M69 40h9" stroke="#dda75d" stroke-width="3" stroke-linecap="round"/>
+</symbol>
+<symbol id="field" viewBox="0 0 120 96">
+  <path fill="#b6caa7" opacity=".34" d="m13 73 49-27 48 25-46 25z"/>
+  <path fill="#34664d" d="m10 65 55 26 46-24V56L65 80 10 56z"/>
+  <path fill="url(#leaf)" d="m10 56 46-26 55 26-46 24z"/>
+  <path fill="url(#water)" d="m53 32 10 1 18 8-54 25-11-5z"/>
+  <path d="m44 64 34-16m-24 21 34-16m-25 22 35-18" stroke="#447f55" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="71" cy="53" rx="17" ry="6" fill="#264f3d" opacity=".28"/>
+  <circle cx="61" cy="49" r="9" fill="#35564b"/><circle cx="61" cy="49" r="4" fill="#f9d788"/>
+  <path fill="#ba6b45" d="M57 37h12v-7h16v15H65z"/><path fill="#dd9654" d="M69 38h20v10H69z"/>
+  <path fill="#c9ebd8" d="M72 32h11v8H72z"/><circle cx="83" cy="49" r="6" fill="#35564b"/><circle cx="83" cy="49" r="2.5" fill="#f9d788"/>
+</symbol>
+<symbol id="progress" viewBox="0 0 120 96">
+  <path fill="#9fc3a6" opacity=".36" d="m12 74 51-29 46 25-48 25z"/>
+  <path fill="#356956" d="m15 66 21-12 17 9v14L36 87 15 76z"/>
+  <path fill="url(#leaf)" d="m15 66 21-12 17 9-17 11z"/>
+  <path fill="#b27447" d="m44 49 20-12 17 10v21L64 78 44 66z"/>
+  <path fill="url(#clay)" d="m44 49 20-12 17 10-17 11z"/>
+  <path fill="#4b8d82" d="m74 31 19-11 16 10v28L93 69 74 57z"/>
+  <path fill="url(#water)" d="m74 31 19-11 16 10-16 10z"/>
+  <path d="M93 25v-14m0 9c-11-3-12-9-11-12 7 1 10 6 11 12zm0-4c7-7 12-8 16-6-2 6-8 9-16 6z" fill="#77a970" stroke="#3d805f" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+<symbol id="samples" viewBox="0 0 120 96">
+  <ellipse cx="61" cy="81" rx="44" ry="13" fill="#769d76" opacity=".2"/>
+  <path fill="#805c3c" d="m22 55 40 19 39-23-8 25-31 16-30-13z"/>
+  <path fill="url(#clay)" d="m22 54 36-22 43 19-39 23z"/>
+  <path d="m31 61 32 13 30-17m-58 10 27 12 29-16m-53 10 24 11 24-13" fill="none" stroke="#edb976" stroke-width="2.6" opacity=".8"/>
+  <path d="M42 58c0-13 8-24 20-25 12 2 17 11 16 21" fill="none" stroke="#8e5f46" stroke-width="4"/>
+  <path fill="#51895e" d="M35 54c-12-11-5-19 3-15 4-12 15-8 16 2 11-4 15 7 5 19z"/>
+  <path fill="#e38d5c" d="M60 48c5-9 19-10 25 1 4 7-4 14-10 15-6-1-12-6-15-16z"/>
+  <path d="M74 49v-8m0 7 6-5" stroke="#327254" stroke-width="2.4" stroke-linecap="round"/>
+  <path fill="#ece8c2" d="m60 22 23 1 3 24-22-1z"/><path d="m65 30 13 1m-12 6 13 1" stroke="#769d77" stroke-width="2" stroke-linecap="round"/>
+</symbol>
+<symbol id="officers" viewBox="0 0 120 96">
+  <ellipse cx="63" cy="79" rx="43" ry="12" fill="#86af8f" opacity=".25"/>
+  <path fill="url(#leaf)" d="M23 74c0-16 11-24 21-24s20 7 20 24L44 86z"/>
+  <path fill="#326451" d="M55 72c1-17 11-25 22-25s20 7 21 22L76 86z"/>
+  <circle cx="44" cy="39" r="13" fill="#bd8c64"/>
+  <path fill="#36554b" d="M31 40c-3-11 4-17 13-17 10 0 17 9 12 17l-6-8-9 5z"/>
+  <circle cx="77" cy="37" r="13" fill="#996b4b"/>
+  <path fill="#324941" d="M64 37c0-9 4-15 12-16 11 0 17 8 14 16-5-1-11-6-14-9-2 4-8 7-12 9z"/>
+  <path fill="url(#cream)" d="m60 57 15 5-3 19-15-6z"/>
+  <path d="m62 65 8 3m-8 2 8 3" stroke="#aac4a1" stroke-width="1.8"/>
+</symbol>
+<symbol id="accommodation" viewBox="0 0 120 96">
+  <path fill="#acc6a7" opacity=".35" d="m11 72 49-28 49 26-45 25z"/>
+  <path fill="#e7d2a0" d="m27 47 33 18v22L27 69z"/>
+  <path fill="#b88b60" d="m60 65 36-21v21L60 87z"/>
+  <path fill="#4b7760" d="m22 49 20-25 35 17-17 27z"/>
+  <path fill="#2d5d4b" d="m42 24 34-19 28 36-44 27 17-27z"/>
+  <path fill="#376b58" d="m40 58 11 6v13l-11-6z"/>
+  <path fill="#d8eed0" d="m71 62 8-5v9l-8 5zM84 54l7-5v10l-7 4z"/>
+  <path fill="#679365" d="M16 75c-8-5-4-20 1-22 5 3 10 16 4 21l-2 7z"/>
+</symbol>
+<symbol id="reports" viewBox="0 0 120 96">
+  <ellipse cx="62" cy="78" rx="43" ry="11" fill="#90b498" opacity=".25"/>
+  <path fill="#8ca48a" d="m27 22 53-8 19 55-52 14z"/>
+  <path fill="url(#cream)" d="m21 19 53-8 19 55-52 14z"/>
+  <path d="m35 28 34-6m-31 14 26-5" stroke="#608c70" stroke-width="3" stroke-linecap="round"/>
+  <path fill="#7ea979" d="m45 54 8-2 4 12-8 2z"/>
+  <path fill="#dcae63" d="m56 46 8-2 6 17-8 2z"/>
+  <path fill="#438877" d="m66 36 8-2 8 24-8 2z"/>
+  <path fill="#b9844e" d="M85 78h22v5H85z"/><ellipse cx="96" cy="78" rx="11" ry="4" fill="#f5ce7d"/>
+  <path fill="#b9844e" d="M87 72h22v5H87z"/><ellipse cx="98" cy="72" rx="11" ry="4" fill="#f5ce7d"/>
+</symbol>
+<symbol id="sync" viewBox="0 0 120 96">
+  <path fill="#afc8ad" opacity=".35" d="m17 69 47-22 40 23-45 20z"/>
+  <path fill="#578178" d="m23 54 37 18 35-17v9L60 83 23 65z"/>
+  <path fill="url(#water)" d="m23 53 38-21 34 22-35 18z"/>
+  <path fill="#326a59" d="m39 20 34 3 14 14v26l-48-3z"/>
+  <path fill="url(#cream)" d="m35 15 34 3 14 14v25l-48-3z"/>
+  <path fill="#9fc598" d="m69 18 14 14-14-2z"/>
+  <path d="m44 33 19 2m-19 6 29 2m-29 6 29 2m-19-18v17m11-8v9" stroke="#6f9c7a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M87 19a13 13 0 0 1 14 17m-4-5 4 6 5-5m-79 5a13 13 0 0 1-14-17m4 5-4-6-5 5" fill="none" stroke="#4b846c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+<symbol id="admin" viewBox="0 0 120 96">
+  <ellipse cx="61" cy="78" rx="43" ry="12" fill="#90ae95" opacity=".25"/>
+  <path fill="#628a71" d="m25 40 36 16 34-16v28L61 87 25 69z"/>
+  <path fill="url(#leaf)" d="m25 40 35-20 35 20-34 17z"/>
+  <path fill="#3f705c" d="M63 14 89 23v16C86 54 76 60 64 65 52 60 42 53 40 39V23z"/>
+  <path fill="url(#cream)" d="m63 18 21 8v13C82 50 74 56 64 60c-10-5-18-11-20-21V26z"/>
+  <path d="m54 39 6 6 11-14" fill="none" stroke="#2f775a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+</svg>

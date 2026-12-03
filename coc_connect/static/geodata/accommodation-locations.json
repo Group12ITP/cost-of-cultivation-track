@@ -1,0 +1,201 @@
+{
+  "source": "https://www.arcgis.com/apps/instant/minimalist/index.html?appid=e302ff0398364486a5fa1363fc0ba68e",
+  "features": [
+    {
+      "location": "Aluttharama",
+      "address": "Govermment Seed Farm, Aluttharama",
+      "x": 239.42,
+      "y": 339.16,
+      "sourceFeature": 8
+    },
+    {
+      "location": "Ambalanthota",
+      "address": "Govermment Seed Farm, Ambalanthota",
+      "x": 243.19,
+      "y": 516.48,
+      "sourceFeature": 7
+    },
+    {
+      "location": "Ampara",
+      "address": "Deputy Director of Agricuture office (Inter Prov), Ampara",
+      "x": 332.69,
+      "y": 355.77,
+      "sourceFeature": 0
+    },
+    {
+      "location": "Angunakolapelessa",
+      "address": "Grain Legume & oil Crop Research & Development Centre, Angunakolapelessa",
+      "x": 227.33,
+      "y": 511.23,
+      "sourceFeature": 13
+    },
+    {
+      "location": "Bandarawela",
+      "address": "Reglonal Agriculture Research & Development Centre, Bandarawela",
+      "x": 227.23,
+      "y": 418.8,
+      "sourceFeature": 21
+    },
+    {
+      "location": "Bathalagoda",
+      "address": "Rice Research & Development Institute, Bathalagoda, Ibbagamuwa",
+      "x": 164.68,
+      "y": 324.98,
+      "sourceFeature": 14
+    },
+    {
+      "location": "Bombuwala",
+      "address": "Reglonal Agriculture Research & Development Centre, Bombuwala",
+      "x": 105.39,
+      "y": 455.24,
+      "sourceFeature": 16
+    },
+    {
+      "location": "Colombo",
+      "address": "Farm Broadcasting Service, Colombo",
+      "x": 89.25,
+      "y": 411.72,
+      "sourceFeature": 25
+    },
+    {
+      "location": "Gannoruwa 1",
+      "address": "Plant Genetic Resources Centre, Gannoruwa",
+      "x": 186.7,
+      "y": 360.08,
+      "sourceFeature": 2
+    },
+    {
+      "location": "Gannoruwa 2",
+      "address": "Horticulture Research & Development Institute, Gannoruwa",
+      "x": 186.13,
+      "y": 359.64,
+      "sourceFeature": 17
+    },
+    {
+      "location": "Girandurukotte",
+      "address": "Agriculture Research Station, Giradurukotte",
+      "x": 242.94,
+      "y": 331.41,
+      "sourceFeature": 20
+    },
+    {
+      "location": "Hingurakgoda",
+      "address": "Seed Cetification & Plant Protection Center, Hingurakgoda",
+      "x": 233.33,
+      "y": 254.96,
+      "sourceFeature": 4
+    },
+    {
+      "location": "Kalpitiya",
+      "address": "Agriculture Research Station, Kalpitya",
+      "x": 68.82,
+      "y": 232.05,
+      "sourceFeature": 26
+    },
+    {
+      "location": "Katunayake",
+      "address": "National Plant Quarantine Station, Katunayake",
+      "x": 88.45,
+      "y": 375.23,
+      "sourceFeature": 27
+    },
+    {
+      "location": "Kilinochchi",
+      "address": "Regional Agriculture Research & Development Centre, Kilinochchi",
+      "x": 160.67,
+      "y": 77.07,
+      "sourceFeature": 22
+    },
+    {
+      "location": "MI- Mahailluppallama",
+      "address": "Field Crop Research & Development Institute, Mahailluppallama",
+      "x": 169.07,
+      "y": 245.37,
+      "sourceFeature": 15
+    },
+    {
+      "location": "Makandura 1",
+      "address": "Regional Agriculture Research & Development Centre, Makandura, Gonawila",
+      "x": 104.36,
+      "y": 352.98,
+      "sourceFeature": 18
+    },
+    {
+      "location": "Makandura 2",
+      "address": "Agriculture Research Station, Makandura, Gonawila",
+      "x": 104.72,
+      "y": 353.0,
+      "sourceFeature": 19
+    },
+    {
+      "location": "Mandurakatiya",
+      "address": "Agriculture Research Station, Mandurakatiya",
+      "x": 282.84,
+      "y": 420.15,
+      "sourceFeature": 23
+    },
+    {
+      "location": "Monaragala",
+      "address": "Deputy Director of Agricuture office (Inter Prov), Monaragala",
+      "x": 248.07,
+      "y": 397.38,
+      "sourceFeature": 1
+    },
+    {
+      "location": "Narahenpita",
+      "address": "Deputy Director office (Seed), Narahenpita, Colombo 5",
+      "x": 89.17,
+      "y": 411.69,
+      "sourceFeature": 9
+    },
+    {
+      "location": "N’ Eliya 1",
+      "address": "Deputy Director of Agricuture office (Seed), Sadathanna Road, NuwaraEliya",
+      "x": 212.96,
+      "y": 403.77,
+      "sourceFeature": 5
+    },
+    {
+      "location": "N’ Eliya 2",
+      "address": "Deputy Director of Agricuture office (Seed) Sadathanna Road, NuwaraEliya",
+      "x": 213.36,
+      "y": 404.04,
+      "sourceFeature": 6
+    },
+    {
+      "location": "Palwehera",
+      "address": "Deputy Director office(seed), Palwehera",
+      "x": 195.8,
+      "y": 273.92,
+      "sourceFeature": 11
+    },
+    {
+      "location": "Polonnaruwa",
+      "address": "Deputy Director office(seed), Polonnaruwa",
+      "x": 240.97,
+      "y": 269.85,
+      "sourceFeature": 10
+    },
+    {
+      "location": "Samanthurei",
+      "address": "Rice Research Station, Samanthurei",
+      "x": 348.26,
+      "y": 348.44,
+      "sourceFeature": 24
+    },
+    {
+      "location": "Weerawila",
+      "address": "District Agricultural Traning, Weerawila",
+      "x": 270.37,
+      "y": 499.24,
+      "sourceFeature": 3
+    },
+    {
+      "location": "kanthale",
+      "address": "Govemment seed Farm, kanthale",
+      "x": 241.47,
+      "y": 212.86,
+      "sourceFeature": 12
+    }
+  ]
+}

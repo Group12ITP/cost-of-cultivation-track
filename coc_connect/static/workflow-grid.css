@@ -1,0 +1,33 @@
+.wf-panel{margin:14px 0 22px;background:#f8fbf7;border:1px solid #d7e7db;border-radius:15px;padding:clamp(12px,2vw,22px);color:#193a2d;min-width:0}
+.wf-head,.wf-toolbar,.wf-footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.wf-head{margin-bottom:12px}.wf-head h2{margin:0;font-size:1.28rem;letter-spacing:-.035em}
+.wf-stage{background:#e5efe6;color:#2d5e45;border-radius:6px;padding:4px 9px;font-size:.82rem;font-weight:650}
+.wf-status-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(155px,46%),1fr));gap:9px;margin:0 0 15px}
+.wf-status{--status:#647a72;--wash:#edf3ef;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;justify-items:start;gap:4px 8px;min-width:0;min-height:76px;padding:10px 12px;border:1px solid #cedfd3;border-radius:10px;text-align:left;background:linear-gradient(125deg,white,var(--wash));color:#183f30}
+.wf-status[data-tone="progress"]{--status:#805619;--wash:#f9ecd0}
+.wf-status[data-tone="complete"]{--status:#226347;--wash:#e0f0e5}
+.wf-status[data-tone="pending"]{--status:#285b73;--wash:#e5eff3}
+.wf-status[aria-pressed=true]{border-color:var(--status);box-shadow:inset 0 -3px var(--status),0 2px 6px #173c2910;background:var(--wash)}
+.wf-status:hover{border-color:var(--status);background:var(--wash)}
+.wf-status-name{font-size:.82rem;font-weight:670;line-height:1.2;overflow-wrap:anywhere}
+.wf-status-icon{display:grid;place-items:center;width:25px;height:25px;grid-column:2;grid-row:1/3;align-self:start;color:var(--status);background:#ffffffab;border-radius:50%;font-size:1rem;font-weight:700}
+.wf-number{font-size:1.65rem;line-height:1.1;letter-spacing:-.06em;font-variant-numeric:tabular-nums;color:var(--status)}
+.wf-status.wf-drop-target{outline:2px dashed var(--status);outline-offset:2px}
+.wf-toolbar{margin-bottom:10px}.wf-toolbar h3{margin:0;font-size:1rem}.wf-search{width:min(100%,245px);min-width:0}
+.wf-programme-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.wf-programme-grid[data-tone="complete"]{--programme-accent:#9bc8aa}
+.wf-programme-grid[data-tone="progress"]{--programme-accent:#e3bf74}
+.wf-programme-grid[data-tone="pending"]{--programme-accent:#a0bdcd}
+.wf-programme{display:grid;justify-content:stretch;justify-items:start;align-content:start;gap:3px;padding:9px 11px;min-width:0;min-height:76px;border:1px solid #d7e5db;border-left:3px solid var(--programme-accent,#c6d9cc);border-radius:9px;text-align:left;background:#fff;color:#173f2e;overflow-wrap:anywhere}
+.wf-programme strong,.wf-programme span,.wf-programme small{max-width:100%;line-height:1.24}
+.wf-programme strong{font-size:.92rem;font-weight:680}.wf-programme span{font-size:.83rem;color:#365d4a}.wf-programme small{font-size:.74rem;color:#506b5c}
+.wf-programme:hover{background:#edf7ef;border-color:#93b79e}.wf-programme[draggable=true]:active{cursor:grabbing}
+.wf-footer{margin-top:10px;min-height:23px}.wf-range{font-size:.81rem;color:#4a6858;font-variant-numeric:tabular-nums}
+.wf-pages{display:flex;flex-wrap:wrap;gap:4px}.wf-page{min-width:32px;padding:4px 7px;border:1px solid #d5e1d8;border-radius:6px;font-size:.86rem;color:#214e3a;background:#fff}
+.wf-page[aria-current="page"]{background:#1e5841;border-color:#1e5841;color:#fff;font-weight:700}
+.wf-empty{grid-column:1/-1;margin:0;padding:17px 12px;border:1px dashed #cbded0;border-radius:8px;color:#4d6859;background:#fcfefb}
+@media(max-width:850px){.wf-programme-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:510px){.wf-status-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.wf-programme-grid{gap:6px}.wf-programme{padding:8px}.wf-status{min-height:66px}.wf-programme small{font-size:.69rem}.wf-search{width:100%}}
+@media(prefers-reduced-motion:no-preference){.wf-programme{animation:wf-enter .24s ease-out both;transition:background .16s,border-color .16s}.wf-status{transition:background .16s,border-color .16s,box-shadow .16s}@keyframes wf-enter{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}}
+
+.wf-season-total{grid-column:1/-1;font-size:.75rem;line-height:1.3;color:#486659}
